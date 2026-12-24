@@ -1,9 +1,7 @@
-# Course-provided brief and datasets: keep local; do not publish without permission.
+# Assignment brief.
 /Projet4 (1).docx
-/restaurants.csv
-/restaurants_inspections.rar
 
-# Extracted and generated data files.
+# Extracted and generated intermediate data files.
 /restaurants_inspections.csv
 /restaurants_inspections_load.csv
 /restaurants_by_grade_a.csv

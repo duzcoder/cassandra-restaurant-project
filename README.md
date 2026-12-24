@@ -5,14 +5,15 @@ de données et aux requêtes CQL avec Apache Cassandra.
 
 ## Données et licence
 
-Les jeux de données et le document de l'énoncé ne sont pas distribués dans ce
-dépôt. Les fichiers sources doivent être obtenus auprès de leur distributeur
-et utilisés conformément à leur licence et aux règles applicables. Les fichiers
-de données et les résultats générés sont exclus du contrôle de version.
+Les fichiers `restaurants.csv` et `restaurants_inspections.rar` sont inclus
+dans ce dépôt. Ils ont été créés pour ce projet. Le document de l'énoncé n'est
+pas inclus. Le CSV extrait et les fichiers intermédiaires produits par le
+traitement sont exclus du contrôle de version.
 
-Le script `prepare_data.py` attend les fichiers suivants à la racine du projet :
+Le script `prepare_data.py` utilise les entrées suivantes à la racine du projet :
 
 - `restaurants.csv` : données des restaurants, sans ligne d'en-tête;
+- `restaurants_inspections.rar` : archive contenant les données d'inspection;
 - `restaurants_inspections.csv` : données d'inspection extraites de l'archive,
   sans ligne d'en-tête.
 
@@ -358,12 +359,13 @@ docker logs --tail 50 cassandra-lab
 
 ## Dépôt GitHub
 
-Les fichiers de données et les CSV générés sont ignorés par Git. Initialisation
-d'un dépôt local contenant uniquement le code et la documentation :
+Le document de l'énoncé, les CSV extraits et les résultats générés sont ignorés
+par Git. Initialisation d'un dépôt contenant le code, la documentation et les
+données sources du projet :
 
 ```bash
 git init
-git add README.md .gitignore prepare_data.py
+git add README.md .gitignore prepare_data.py restaurants.csv restaurants_inspections.rar
 git status
 ```
 
